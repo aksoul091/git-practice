@@ -5,6 +5,6 @@ def calculate_average(numbers):
     return sum(numbers) / len(numbers)
 
 
-marks = [80, 75, 90, 85]
+marks = [90, 85, 95, 80, 75]
 
 print("Average:", calculate_average(marks))
